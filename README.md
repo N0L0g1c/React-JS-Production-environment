@@ -1,6 +1,6 @@
 # JavaScript/React Production Server Setup
 
-A comprehensive suite of scripts and configurations to transform a fresh Linux server into a production-ready environment for JavaScript and React applications.
+A suite of scripts and configurations to transform a fresh Linux server into a production-ready environment for JavaScript and React applications.
 
 ## 🚀 Overview
 
